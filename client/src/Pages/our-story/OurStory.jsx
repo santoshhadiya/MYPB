@@ -4,8 +4,8 @@ import { Play, Star, Award, Users, Globe, BookOpen } from 'lucide-react';
 import Benner from '../Componats/Benner';
 import storyImg from "../../assets/banner_our_story.png";
 import brother from "../../assets/brothers.png";
-import Owner_video from "../../assets/Owner_video.mp4";
-import Owner_video_thumbnail from "../../assets/Owner_video_Thumbnail.webp";
+/* import Owner_video from "../../assets/Owner_video.mp4"; */
+/* import Owner_video_thumbnail from "../../assets/Owner_video_Thumbnail.webp"; */
 
 
 
@@ -160,8 +160,8 @@ const OurStory = () => {
             <div className="relative w-[400px] h-[600px] aspect-video rounded-3xl overflow-hidden shadow-2xl bg-black group cursor-pointer">
               {/* NOTE: Add onClick handler to play video logic if needed, or use default controls */}
               <video
-                src={Owner_video} /* Replace with {Owner_video} */
-                poster={Owner_video_thumbnail}
+                src="https://cdn.shopify.com/videos/c/o/v/81422ae842aa4f0f8076240d9eb27cb6.mp4#t=0.1"
+                
                 className="w-full h-full object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300"
                 controls
                 preload="none"
